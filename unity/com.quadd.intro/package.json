@@ -1,0 +1,10 @@
+{
+  "name": "com.quadd.intro",
+  "version": "0.1.0",
+  "displayName": "Quad D Intro",
+  "description": "Reusable Quad D studio intro, video player and scene creation menu.",
+  "unity": "6000.0",
+  "author": { "name": "Quad D", "url": "https://github.com/ChoiDaeYoung-94" },
+  "license": "SEE LICENSE.md",
+  "dependencies": { "com.unity.modules.video": "1.0.0", "com.unity.modules.audio": "1.0.0" }
+}

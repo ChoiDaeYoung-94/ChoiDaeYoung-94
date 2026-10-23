@@ -1,0 +1,7 @@
+{
+  "name": "QuadD.Intro.Editor",
+  "rootNamespace": "QuadD.Editor",
+  "references": ["QuadD.Intro"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

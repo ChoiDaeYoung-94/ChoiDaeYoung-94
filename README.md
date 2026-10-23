@@ -1,14 +1,21 @@
-<img src="./assets/header.svg" width="100%" alt="ChoiDaeYoung — Game Client Developer" />
+<img src="./brand/quad-d-banner.png" width="100%" alt="Quad D — Games & Development. 네 개의 D로 만든 스튜디오 심볼" />
 
 <p align="center">
-  <b>게임플레이와 게임 시스템을 구현하는 클라이언트 개발자입니다.</b><br/>
-  Unity · C# · TypeScript · Phaser
+  <b>작은 아이디어를, 플레이할 수 있는 즐거움으로.</b><br/>
+  Quad D · 쿼드디 — ChoiDaeYoung의 게임 개발 스튜디오 브랜드<br/>
+  <sub>게임 소개 · 개발 기록 · 재사용 가능한 시스템과 도구</sub>
 </p>
 
 <p align="center">
-  <a href="https://young-94.tistory.com/">기술 블로그</a> &nbsp; · &nbsp;
-  <a href="https://github.com/ChoiDaeYoung-94?tab=repositories">전체 저장소</a>
+  <a href="#진행-중인-게임">게임</a> &nbsp; · &nbsp;
+  <a href="https://young-94.tistory.com/">개발 블로그</a> &nbsp; · &nbsp;
+  <a href="./docs/notices/README.md">공지</a> &nbsp; · &nbsp;
+  <a href="./docs/policies/README.md">지원·정책 안내</a> &nbsp; · &nbsp;
+  <a href="./brand/README.md">브랜드·인트로</a>
 </p>
+
+**Quad D**는 게임을 만들고, 만드는 과정을 기록하는 공간입니다.
+아래에서 개발 중인 게임과 구현 내용을 살펴보실 수 있습니다.
 
 ## 진행 중인 게임
 
@@ -73,6 +80,8 @@
 | [project-base](https://github.com/ChoiDaeYoung-94/project-base) | 공통 씬·스크립트·프리팹을 모은 프로젝트 시작 기반 | 재사용 에셋 모음 |
 
 ## 사용 기술
+
+개발자 **ChoiDaeYoung** · Unity 기반 게임플레이와 게임 시스템을 구현합니다.
 
 | 분야 | 기술 |
 | --- | --- |

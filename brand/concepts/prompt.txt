@@ -1,0 +1,5 @@
+Tool: built-in image_gen (transparent background).
+Mode: logo-brand, initial identity exploration.
+Original generated raster is preserved without image edits.
+
+Use case: logo-brand. Asset type: final transparent PNG studio emblem for an independent game studio called Quad D. Create ONE bold geometric emblem ONLY, no typography, no sheet, no mockup. It is composed of exactly four identical capital D glyph shapes, each with a straight stem and a rounded outer bowl, rotated around a central point in a precise 2 by 2 pinwheel arrangement. Each D remains distinct and recognizable with an open transparent counter. Together the four Ds form a compact friendly four-petal mechanical flower/building block mark, suggesting something assembled with four satisfying clicks. Flat single warm orange #FF8A4C, crisp edges, generous clear padding, perfectly centered, very strong silhouette even at 32px. No gradients, no shadows, no texture, no gloss, no extra shapes, no text, no border. Actual transparent background. Premium playful indie game studio identity, simple vector-friendly construction.

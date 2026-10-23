@@ -1,0 +1,4 @@
+node_modules/
+_verification/
+tools/__pycache__/
+*.log

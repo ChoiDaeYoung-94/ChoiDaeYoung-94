@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quad D · Intro Preview</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#10151c;color:#f5f2eb}*{box-sizing:border-box}body{margin:0;padding:40px 24px}main{max-width:1080px;margin:auto}.eyebrow{color:#ff8a4c;letter-spacing:.24em;font-size:12px}h1{font-size:clamp(32px,6vw,60px);letter-spacing:-.05em;margin:20px 0 12px}p{color:#a7afba;line-height:1.7}video{width:100%;aspect-ratio:16/9;border:1px solid #303947;border-radius:18px;background:#10151c;margin:24px 0}button,a{border:1px solid #414b58;background:transparent;color:#f5f2eb;padding:12px 20px;border-radius:10px;cursor:pointer;text-decoration:none;display:inline-block;font-size:15px}button:hover,a:hover{border-color:#ff8a4c}button:focus-visible,a:focus-visible{outline:2px solid #ff8a4c;outline-offset:4px}.row{display:flex;gap:12px;flex-wrap:wrap}.hint{font-size:13px}footer{margin-top:36px;color:#a7afba;font-size:12px}
+</style>
+<main><div class="eyebrow">QUAD D / MOTION IDENTITY 01</div><h1>Four Ds. One beginning.</h1><p>네 개의 D가 모여 시작되는 Quad D의 게임 인트로입니다.<br>재생 버튼을 누르면 짧은 효과음과 함께 시작합니다.</p>
+<video id="intro" controls playsinline preload="metadata" poster="quad-d-intro-poster.png"><source src="../unity/com.quadd.intro/Runtime/Resources/QuadD/QuadDIntro.mp4" type="video/mp4">브라우저에서 MP4 재생을 지원하지 않습니다.</video>
+<div class="row"><button id="replay" type="button">처음부터 재생</button><a href="../unity/com.quadd.intro/Runtime/Resources/QuadD/QuadDIntro.mp4" download>MP4 저장</a><a href="quad-d-brand-board.png">로고 살펴보기</a></div><p class="hint" id="status" aria-live="polite">1920 × 1080 · 30 fps · 3.4 s · H.264 / AAC</p><footer>Quad D · Games &amp; Development</footer></main>
+<script>const video=document.querySelector('#intro');video.volume=.65;document.querySelector('#replay').addEventListener('click',async()=>{video.currentTime=0;try{await video.play()}catch(e){document.querySelector('#status').textContent='영상 재생을 시작하지 못했습니다. 파일을 내려받아 확인해 주세요.'}});</script>
+</html>
