@@ -1,0 +1,26 @@
+# Quad D 지원 및 문의
+
+게임 이용 중의 문제, 의견, 협업 제안은 아래 주소로 보내주세요.
+
+**이메일:** [chleodud1410@gmail.com](mailto:chleodud1410@gmail.com)
+
+## 게임 관련 문의
+
+메일 제목에 게임 이름을 적어주시면 확인하기 쉽습니다.
+문제가 발생한 기기·운영체제, 게임 버전, 발생 상황과 재현 방법을 함께 알려주세요.
+가능하면 화면 캡처도 첨부해 주세요.
+
+기술적인 버그 제보는 각 게임의 GitHub Issues에서도 접수할 수 있습니다.
+
+| 게임 | 게임 소개 | 기술 제보 |
+| --- | --- | --- |
+| Pawblossom Puzzle | [상세 안내](games/pawblossom-puzzle.md) | [Issues](https://github.com/ChoiDaeYoung-94/Pawblossom-Puzzle/issues) |
+| Sudden Force FPS | [상세 안내](games/sudden-force.md) | [Issues](https://github.com/ChoiDaeYoung-94/sudden-force-fps/issues) |
+| Monster Tamer | [상세 안내](games/monster-tamer.md) | [Issues](https://github.com/ChoiDaeYoung-94/Tamer/issues) |
+
+## 약관과 개인정보
+
+각 게임에 적용되는 문서는 [게임별 정책 안내](policies/README.md)에서 연결합니다.
+게임 안이나 스토어에 게시된 기존 정책이 있다면 해당 문서를 먼저 확인해 주세요.
+
+[공지](notices/README.md) · [Quad D 홈](../README.md)
