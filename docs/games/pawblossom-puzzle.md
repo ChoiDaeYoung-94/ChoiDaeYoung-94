@@ -9,11 +9,9 @@
 
 ## 개발 현황
 
-**개발 중 · 시제품 단계**
+**Android 출시 준비**
 
-현재 시제품에는 10개 스테이지와 영어·한국어 지원이 포함되어 있습니다.
-Android 기기 검증과 콘텐츠 보강을 진행할 예정이며,
-정식 출시 일정과 스토어 링크는 확정 후 안내합니다.
+500개 레벨과 25개 풍경을 담은 Android 버전을 테스트하고 있습니다. 한국어와 영어를 지원합니다.
 
 ## 실제 플레이 화면
 
@@ -23,4 +21,4 @@ Android 기기 검증과 콘텐츠 보강을 진행할 예정이며,
 
 [개발 저장소](https://github.com/ChoiDaeYoung-94/Pawblossom-Puzzle) · [개발 계획](https://github.com/ChoiDaeYoung-94/Pawblossom-Puzzle/blob/main/docs/roadmap.ko.md) · [문의](../support.md) · [정책 안내](../policies/README.md)
 
-개발 현황 안내 기준: 2026-10-23. [Quad D 홈](../../README.md)
+개발 현황 안내 기준: 2026-11-22. [Quad D 홈](../../README.md)

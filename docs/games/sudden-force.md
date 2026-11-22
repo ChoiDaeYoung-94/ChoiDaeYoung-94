@@ -9,15 +9,12 @@
 
 ## 개발 현황
 
-**개발 중 · 내부 테스트 단계**
+**멀티플레이 테스트 중**
 
-PC·Android 멀티플레이 검증과 Google Play 내부 테스트 배포를 진행했습니다.
-Play 설치본의 로그인·경기와 기기 호환성 확인이 남아 있습니다.
-내부 테스트 배포는 일반 이용자를 위한 정식 출시를 의미하지 않습니다.
-공개 플레이와 스토어 정보는 준비 후 안내합니다.
+Google Play 내부 테스트 배포를 진행했습니다. 최근에는 Android 로그인 재시도 안내와 캐릭터 보행·재장전 동작을 다듬었습니다.
 
 상단 이미지는 스튜디오 소개용 타이틀 카드이며 실제 게임 화면이 아닙니다.
 
 [개발 저장소](https://github.com/ChoiDaeYoung-94/sudden-force-fps) · [검증 기록](https://github.com/ChoiDaeYoung-94/sudden-force-fps/blob/main/MULTIPLAYER_TEST_PLAN.md) · [문의](../support.md) · [정책 안내](../policies/README.md)
 
-개발 현황 안내 기준: 2026-10-23. [Quad D 홈](../../README.md)
+개발 현황 안내 기준: 2026-11-22. [Quad D 홈](../../README.md)

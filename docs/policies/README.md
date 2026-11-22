@@ -12,6 +12,7 @@
 | [Pawblossom Puzzle](../games/pawblossom-puzzle.md) | 게시 전 |
 | [Sudden Force FPS](../games/sudden-force.md) | 게시 전 |
 | [Monster Tamer](../games/monster-tamer.md) | 게시 전 |
+| [검사키우기](../games/incremental.md) | [개발 저장소의 개인정보 처리방침](https://github.com/ChoiDaeYoung-94/incremental#개인정보처리방침) |
 
 게임별 기능과 실제 데이터 처리 내용을 확인한 후 문서를 게시합니다.
 출시 전 정책을 확정하고 게임·스토어의 링크도 같은 문서를 가리키도록 연결할 예정입니다.

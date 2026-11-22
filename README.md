@@ -7,22 +7,22 @@
 </p>
 
 <p align="center">
-  <a href="#만들고-있는-게임">게임</a> &nbsp; / &nbsp;
+  <a href="#스튜디오-게임">게임</a> &nbsp; / &nbsp;
   <a href="./docs/notices/README.md">소식</a> &nbsp; / &nbsp;
   <a href="./docs/about.md">Quad D 이야기</a> &nbsp; / &nbsp;
   <a href="./docs/support.md">지원·문의</a> &nbsp; / &nbsp;
   <a href="./docs/policies/README.md">정책 안내</a>
 </p>
 
-## 만들고 있는 게임
+## 스튜디오 게임
 
 <table>
 <tr>
 <td width="36%" align="center"><a href="./docs/games/pawblossom-puzzle.md"><img src="./brand/games/pawblossom-puzzle.png" width="310" alt="Pawblossom Puzzle 소개용 타이틀 카드" /></a></td>
 <td width="64%">
 <h3>Pawblossom Puzzle</h3>
-<p>동물 친구들과 숲속 마을을 가꾸는 <b>매치3 퍼즐.</b><br/>블록을 맞추고, 연쇄와 특수블록으로 한 판의 즐거움을 만듭니다.</p>
-<p><sub>개발 중 · 시제품 단계</sub></p>
+<p>핍과 함께 25개 풍경을 여행하는 매치3 퍼즐입니다. 500개 레벨에서 블록을 맞추고 정원을 가꿉니다.</p>
+<p><sub>Android 출시 준비</sub></p>
 <p><a href="./docs/games/pawblossom-puzzle.md">게임 소개·플레이 화면 →</a></p>
 </td>
 </tr>
@@ -30,8 +30,8 @@
 <td width="36%" align="center"><a href="./docs/games/sudden-force.md"><img src="./brand/games/sudden-force.png" width="310" alt="Sudden Force FPS 소개용 타이틀 카드" /></a></td>
 <td width="64%">
 <h3>Sudden Force FPS</h3>
-<p>팀원과 함께 승부를 겨루는 <b>멀티플레이 FPS.</b><br/>로비에서 만나 팀전 경기와 결과 확인까지 함께합니다.</p>
-<p><sub>개발 중 · 내부 테스트 단계</sub></p>
+<p>팀을 이뤄 승부를 겨루는 멀티플레이 FPS입니다. 로비에서 만나 경기를 치르고 팀 점수를 확인합니다.</p>
+<p><sub>멀티플레이 테스트 중</sub></p>
 <p><a href="./docs/games/sudden-force.md">게임 소개·개발 현황 →</a></p>
 </td>
 </tr>
@@ -39,9 +39,18 @@
 <td width="36%" align="center"><a href="./docs/games/monster-tamer.md"><img src="./brand/games/monster-tamer.png" width="310" alt="Monster Tamer 소개용 타이틀 카드" /></a></td>
 <td width="64%">
 <h3>Monster Tamer</h3>
-<p>몬스터를 포획하고 동료로 모아 함께 싸우는 <b>3D 액션 게임.</b><br/>새로운 동료를 만나고, 함께 싸우며 성장합니다.</p>
-<p><sub>개발 중 · 기능 정비 및 검증 단계</sub></p>
-<p><a href="./docs/games/monster-tamer.md">게임 소개·플레이 영상 →</a></p>
+<p>몬스터를 포획해 동료로 삼고 함께 싸우는 3D 액션 게임입니다.</p>
+<p><sub>Google Play 등록 · 업데이트 준비</sub></p>
+<p><a href="./docs/games/monster-tamer.md">게임 소개·플레이 영상 →</a> · <a href="https://play.google.com/store/apps/details?id=com.AeDeong.MonsterTamer">Google Play</a></p>
+</td>
+</tr>
+<tr>
+<td align="center"><b>Incremental</b></td>
+<td>
+<h3>검사키우기</h3>
+<p>검사를 성장시키는 Android용 2D 방치형 게임입니다.</p>
+<p><sub>Google Play 등록</sub></p>
+<p><a href="./docs/games/incremental.md">게임 소개·시연 영상 →</a> · <a href="https://play.google.com/store/apps/details?id=com.AeDeong.orgIncremental">Google Play</a></p>
 </td>
 </tr>
 </table>

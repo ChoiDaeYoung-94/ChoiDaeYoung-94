@@ -17,6 +17,7 @@
 | Pawblossom Puzzle | [상세 안내](games/pawblossom-puzzle.md) | [Issues](https://github.com/ChoiDaeYoung-94/Pawblossom-Puzzle/issues) |
 | Sudden Force FPS | [상세 안내](games/sudden-force.md) | [Issues](https://github.com/ChoiDaeYoung-94/sudden-force-fps/issues) |
 | Monster Tamer | [상세 안내](games/monster-tamer.md) | [Issues](https://github.com/ChoiDaeYoung-94/Tamer/issues) |
+| 검사키우기 | [상세 안내](games/incremental.md) | [Issues](https://github.com/ChoiDaeYoung-94/incremental/issues) |
 
 ## 약관과 개인정보
 

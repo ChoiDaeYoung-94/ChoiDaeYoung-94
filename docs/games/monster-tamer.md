@@ -9,11 +9,11 @@
 
 ## 개발 현황
 
-**개발 중 · 기능 정비 및 검증 단계**
+**Google Play 등록 · 업데이트 준비**
 
-계정·저장과 광고·구매 연동을 포함한 기능을 정비하고 있습니다.
-가입 화면, 운영 앱 전체 흐름과 최종 출시 빌드 확인이 남아 있습니다.
-정식 출시 일정과 최신 배포 정보는 확정 후 안내합니다.
+Google Play에 등록된 게임입니다. 다음 업데이트를 위해 Android 설치본을 검증하고 심사를 준비하고 있습니다.
+
+[Google Play에서 보기](https://play.google.com/store/apps/details?id=com.AeDeong.MonsterTamer)
 
 [기존 플레이 영상 보기](https://github.com/user-attachments/assets/243e5193-5e8f-4966-8b98-c724b62767dd)
 
@@ -22,4 +22,4 @@
 
 [개발 저장소](https://github.com/ChoiDaeYoung-94/Tamer) · [개발 기록](https://github.com/ChoiDaeYoung-94/Tamer/blob/main/docs/revival/recovery-execution-backlog.ko.md) · [문의](../support.md) · [정책 안내](../policies/README.md)
 
-개발 현황 안내 기준: 2026-10-23. [Quad D 홈](../../README.md)
+개발 현황 안내 기준: 2026-11-22. [Quad D 홈](../../README.md)
