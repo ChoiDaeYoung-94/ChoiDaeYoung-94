@@ -2,7 +2,7 @@
 
 게임 이용 중의 문제, 의견, 협업 제안은 아래 주소로 보내주세요.
 
-**이메일:** [chleodud1410@gmail.com](mailto:chleodud1410@gmail.com)
+**이메일:** [doeud1410@gmail.com](mailto:doeud1410@gmail.com)
 
 ## 게임 관련 문의
 

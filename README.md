@@ -87,7 +87,7 @@ https://github.com/user-attachments/assets/fa949a36-8489-4d7c-8b21-ab0632fbcd66
 
 게임 관련 의견과 협업 제안을 기다립니다.
 
-[이메일 문의](mailto:chleodud1410@gmail.com) &nbsp; · &nbsp; [게임별 지원 안내](./docs/support.md) &nbsp; · &nbsp; [약관·개인정보 안내](./docs/policies/README.md)
+[이메일 문의](mailto:doeud1410@gmail.com) &nbsp; · &nbsp; [게임별 지원 안내](./docs/support.md) &nbsp; · &nbsp; [약관·개인정보 안내](./docs/policies/README.md)
 
 ---
 
