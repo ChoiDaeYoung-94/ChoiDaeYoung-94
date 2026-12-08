@@ -16,7 +16,7 @@ Photon Cloud 운영사는 미국에 있으며 선택된 서버와 방장의 위�
 
 ## Google Play 게임즈를 선택한 경우
 
-**Google Play Games**를 누르면 Google Play 게임즈가 인증을 처리합니다. 인증에 성공하면 게임즈 SDK는 플레이어 ID, 게이머 표시 이름과 프로필 아이콘 주소를 읽고 이 게임의 업적 정보를 조회합니다. Google은 SDK의 안정성과 서비스 개선을 위해 이용 및 진단 정보를 수집합니다. 경기 중에는 게임이 자동으로 붙인 참가자 이름이 표시됩니다. Google이 보관하는 게임별 데이터나 Play 게임즈 프로필은 Google 설정에서 삭제할 수 있습니다. [Google Play 게임즈 데이터 삭제 방법](https://support.google.com/googleplay/answer/9130646?hl=ko) · [Google 개인정보처리방침](https://policies.google.com/privacy?hl=ko)
+**Google Play Games**를 누르면 Google Play 게임즈가 인증을 처리합니다. 인증에 성공하면 게임즈 SDK는 플레이어 ID, 게이머 표시 이름과 프로필 아이콘 주소를 읽고 이 게임의 업적 정보를 조회합니다. Google은 SDK의 안정성과 서비스 개선을 위해 이용 및 진단 정보를 수집합니다. 경기 중에는 게임이 자동으로 붙인 참가자 이름이 표시됩니다. Google Play 게임즈에 전송되는 게임 이용 정보는 게임즈 프로필에 연결되며 프로필 공개 설정에 따라 다른 Google 제품에 표시될 수 있습니다. Google이 보관하는 게임별 데이터나 Play 게임즈 프로필은 Google 설정에서 삭제할 수 있습니다. [Google Play 게임즈 데이터 삭제 방법](https://support.google.com/googleplay/answer/9130646?hl=ko) · [Google 개인정보처리방침](https://policies.google.com/privacy?hl=ko)
 
 ## 기기에 남는 설정
 
@@ -44,7 +44,7 @@ Exit Games, Inc., the US company that operates Photon Cloud, can be reached at *
 
 ## Optional Google Play Games sign-in
 
-If you choose **Google Play Games**, Google handles authentication. On successful sign-in, the SDK reads your player ID, gamer display name and profile icon URL and retrieves achievement information for the game. Google collects SDK usage and diagnostics to maintain and improve its service. Other players see the player label assigned by the game. You can delete game-specific Play Games data or your Play Games profile through Google. [Delete Play Games data](https://support.google.com/googleplay/answer/9130646?hl=en) · [Google Privacy Policy](https://policies.google.com/privacy?hl=en)
+If you choose **Google Play Games**, Google handles authentication. On successful sign-in, the SDK reads your player ID, gamer display name and profile icon URL and retrieves achievement information for the game. Google collects SDK usage and diagnostics to maintain and improve its service. Other players see the player label assigned by the game. Game activity sent to Play Games is associated with your Play Games identity and may appear in other Google products according to your profile visibility settings. You can delete game-specific Play Games data or your Play Games profile through Google. [Delete Play Games data](https://support.google.com/googleplay/answer/9130646?hl=en) · [Google Privacy Policy](https://policies.google.com/privacy?hl=en)
 
 ## Device settings and privacy requests
 
