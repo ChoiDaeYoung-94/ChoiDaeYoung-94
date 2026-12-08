@@ -20,7 +20,7 @@ Desert House의 골목과 옥상을 누비며 상대 팀과 점수를 겨루는 
 
 *엄폐물 앞에서 본 조작 화면 · Google Play 내부 테스트판*
 
-**방 만들기** — 직접 경기를 열려면 로비에서 공개 방을 만드세요. 함께할 플레이어가 들어오면 팀 준비를 진행합니다.
+**방 만들기** — 직접 경기를 열려면 로비에서 공개 방을 만드세요. 플레이어 이름과 방 코드는 자동으로 정해집니다. 방에서는 정해진 문구 네 가지로 팀원과 소통할 수 있습니다.
 
 ![로비에서 공개 방을 만드는 화면](media/sudden-force/create-room.jpg)
 
@@ -28,6 +28,6 @@ Desert House의 골목과 옥상을 누비며 상대 팀과 점수를 겨루는 
 
 ## 테스트 현황
 
-Android **1.0.200(빌드 66)**은 Google Play 내부 테스트 중입니다. 플레이하려면 Google Play 게임즈 로그인과 네트워크 연결이 필요합니다.
+Android **빌드 69**는 Google Play 내부 테스트 중입니다. **Play as Guest**를 선택하면 게스트로 온라인 경기에 참가할 수 있습니다. Google Play 게임즈 로그인은 선택 사항이며, 두 방식 모두 네트워크 연결이 필요합니다.
 
 [개인정보처리방침 · Privacy Policy](../policies/sudden-force-privacy.md) · [게임 문의](../support.md) · [Quad D의 다른 게임](../../README.md)
