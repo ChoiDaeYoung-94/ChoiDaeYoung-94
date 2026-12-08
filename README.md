@@ -31,7 +31,7 @@
 <td width="64%">
 <h3>Sudden Force FPS</h3>
 <p>팀을 이뤄 승부를 겨루는 멀티플레이 FPS입니다. 로비에서 만나 경기를 치르고 팀 점수를 확인합니다.</p>
-<p><sub>멀티플레이 테스트 중</sub></p>
+<p><sub>Android · 내부 테스트 중</sub></p>
 <p><a href="./docs/games/sudden-force.md">게임 소개·개발 현황 →</a></p>
 </td>
 </tr>
