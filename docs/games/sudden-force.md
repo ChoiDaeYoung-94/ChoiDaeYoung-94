@@ -30,4 +30,4 @@ Desert House의 골목과 옥상을 누비며 상대 팀과 점수를 겨루는 
 
 Android **1.0.200(빌드 66)**은 Google Play 내부 테스트 중입니다. 플레이하려면 Google Play 게임즈 로그인과 네트워크 연결이 필요합니다.
 
-[게임 문의](../support.md) · [Quad D의 다른 게임](../../README.md)
+[개인정보처리방침 · Privacy Policy](../policies/sudden-force-privacy.md) · [게임 문의](../support.md) · [Quad D의 다른 게임](../../README.md)

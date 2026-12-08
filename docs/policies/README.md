@@ -3,14 +3,12 @@
 이 문서는 게임별 지원 정보와 정책 문서의 위치를 안내하는 페이지입니다.
 이 문서 자체는 이용약관이나 개인정보 처리방침이 아닙니다.
 
-현재 이 공간에 게시된 게임별 이용약관·개인정보 처리방침은 없습니다.
-게임별 문서가 준비되면 **적용 게임, 시행일, 지원 연락처, 문서 링크**를 명시하여 안내합니다.
 게임 안이나 스토어에 별도로 게시된 기존 정책이 있는 경우에는 해당 문서를 확인해 주세요.
 
 | 게임 | 이 공간의 약관·개인정보 처리방침 |
 | --- | --- |
 | [Pawblossom Puzzle](../games/pawblossom-puzzle.md) | 게시 전 |
-| [Sudden Force FPS](../games/sudden-force.md) | 게시 전 |
+| [Sudden Force FPS](../games/sudden-force.md) | [개인정보처리방침 · 한국어 / English](sudden-force-privacy.md) · 2026년 12월 8일 시행 · [문의](mailto:doeud1410@gmail.com) |
 | [Monster Tamer](../games/monster-tamer.md) | 게시 전 |
 | [검사키우기](../games/incremental.md) | [개발 저장소의 개인정보 처리방침](https://github.com/ChoiDaeYoung-94/incremental#개인정보처리방침) |
 
