@@ -22,7 +22,7 @@ Desert House의 골목과 옥상을 누비며 상대 팀과 점수를 겨루는 
 
 **방 만들기** — 직접 경기를 열려면 로비에서 공개 방을 만드세요. 플레이어 이름과 방 코드는 자동으로 정해집니다. 대기방에서 고른 문구는 상대 팀을 포함해 같은 방에 있는 모두에게 표시됩니다.
 
-![로비에서 공개 방을 만드는 화면](media/sudden-force/create-room.jpg)
+![로비에서 공개 방을 만드는 화면](media/sudden-force/create-room.png)
 
 *공개 방 만들기 · Google Play 내부 테스트판*
 
