@@ -9,7 +9,7 @@
 | --- | --- |
 | [Pawblossom Puzzle](../games/pawblossom-puzzle.md) | 게시 전 |
 | [Sudden Force FPS](../games/sudden-force.md) | [개인정보처리방침 · 한국어 / English](sudden-force-privacy.md) · 2026년 12월 8일 시행 · [문의](mailto:doeud1410@gmail.com) |
-| [Monster Tamer](../games/monster-tamer.md) | 게시 전 |
+| [Monster Tamer](../games/monster-tamer.md) | [개인정보처리방침](monster-tamer-privacy.md) · [계정 및 데이터 삭제 요청](monster-tamer-deletion.md) |
 | [검사키우기](../games/incremental.md) | [개발 저장소의 개인정보 처리방침](https://github.com/ChoiDaeYoung-94/incremental#개인정보처리방침) |
 
 게임별 기능과 실제 데이터 처리 내용을 확인한 후 문서를 게시합니다.

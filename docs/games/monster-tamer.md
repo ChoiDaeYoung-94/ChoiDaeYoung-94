@@ -19,4 +19,4 @@
 
 2026년 12월 11일 Android 버전을 업데이트했습니다. 게임 시작 화면과 마을 UI를 개선했습니다. 처음 플레이한다면 **Google 없이 시작**으로 모험을 시작할 수 있습니다. 기존 Google Play Games 이용자는 원래 사용하던 계정으로 시작하세요.
 
-[이전 버전 플레이 영상](https://github.com/user-attachments/assets/243e5193-5e8f-4966-8b98-c724b62767dd) · [문의](../support.md) · [정책 안내](../policies/README.md) · [Quad D 홈](../../README.md)
+[이전 버전 플레이 영상](https://github.com/user-attachments/assets/243e5193-5e8f-4966-8b98-c724b62767dd) · [문의](../support.md) · [개인정보처리방침](../policies/monster-tamer-privacy.md) · [계정 삭제 요청](../policies/monster-tamer-deletion.md) · [Quad D 홈](../../README.md)
