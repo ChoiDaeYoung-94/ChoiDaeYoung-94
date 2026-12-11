@@ -21,8 +21,8 @@
 <td width="36%" align="center"><a href="./docs/games/pawblossom-puzzle.md"><img src="./brand/games/pawblossom-puzzle.png" width="310" alt="Pawblossom Puzzle 소개용 타이틀 카드" /></a></td>
 <td width="64%">
 <h3>Pawblossom Puzzle</h3>
-<p>핍과 함께 25개 풍경을 여행하는 매치3 퍼즐입니다. 500개 레벨에서 블록을 맞추고 정원을 가꿉니다.</p>
-<p><sub>Android 출시 준비</sub></p>
+<p>핍과 함께 50곳의 풍경을 여행하는 매치3 퍼즐입니다. 1,000개 스테이지에서 모은 별과 코인으로 정원을 가꿉니다.</p>
+<p><sub>Android · Google Play 비공개 테스트 중 (한국·미국)</sub></p>
 <p><a href="./docs/games/pawblossom-puzzle.md">게임 소개·플레이 화면 →</a></p>
 </td>
 </tr>
