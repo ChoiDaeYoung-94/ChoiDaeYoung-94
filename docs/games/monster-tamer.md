@@ -2,24 +2,21 @@
 
 ![Monster Tamer 타이틀 카드](../../brand/games/monster-tamer.png)
 
-**몬스터를 포획하고 동료로 모아 함께 싸우는 3D 액션 게임.**
+**사냥터에서 만난 몬스터가 다음 전투의 동료가 됩니다.**
 
-몬스터와 전투하고, 새로운 동료를 모으며 성장하는 게임을 개발하고 있습니다.
-전투·포획·동료·성장 시스템을 중심으로 게임을 다듬고 있습니다.
+테이머를 움직여 풀밭의 몬스터와 싸우세요. 약해진 몬스터를 포획하면 곁에서 함께 싸웁니다. 마을로 돌아오면 사냥으로 모은 골드로 검과 방패를 고르거나 새 동료를 만날 수 있습니다.
 
-## 개발 현황
+[Google Play에서 Monster Tamer 설치하기](https://play.google.com/store/apps/details?id=com.AeDeong.MonsterTamer)
 
-**Google Play 등록 · 업데이트 준비**
+## 실제 게임 화면
 
-Google Play에 등록된 게임입니다. 다음 업데이트를 위해 Android 설치본을 검증하고 심사를 준비하고 있습니다.
+<p>
+  <img src="../../brand/games/monster-tamer-field.png" width="230" alt="풀밭에서 박쥐와 보물상자 모양 몬스터를 상대하는 테이머" />
+  <img src="../../brand/games/monster-tamer-village.png" width="230" alt="나무 계단을 올라 마을 상점 앞에 선 테이머" />
+</p>
 
-[Google Play에서 보기](https://play.google.com/store/apps/details?id=com.AeDeong.MonsterTamer)
+## 1.0.5 업데이트
 
-[기존 플레이 영상 보기](https://github.com/user-attachments/assets/243e5193-5e8f-4966-8b98-c724b62767dd)
+2026년 12월 11일 Android 버전을 업데이트했습니다. 게임 시작 화면과 마을 UI를 개선했습니다. 처음 플레이한다면 **Google 없이 시작**으로 모험을 시작할 수 있습니다. 기존 Google Play Games 이용자는 원래 사용하던 계정으로 시작하세요.
 
-상단 이미지는 스튜디오 소개용 타이틀 카드이며 실제 게임 화면이 아닙니다.
-기존 플레이 영상은 현재 개발 버전과 차이가 있을 수 있습니다.
-
-[개발 저장소](https://github.com/ChoiDaeYoung-94/Tamer) · [개발 기록](https://github.com/ChoiDaeYoung-94/Tamer/blob/main/docs/revival/recovery-execution-backlog.ko.md) · [문의](../support.md) · [정책 안내](../policies/README.md)
-
-개발 현황 안내 기준: 2026-11-22. [Quad D 홈](../../README.md)
+[이전 버전 플레이 영상](https://github.com/user-attachments/assets/243e5193-5e8f-4966-8b98-c724b62767dd) · [문의](../support.md) · [정책 안내](../policies/README.md) · [Quad D 홈](../../README.md)

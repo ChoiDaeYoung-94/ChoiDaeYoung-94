@@ -40,7 +40,7 @@
 <td width="64%">
 <h3>Monster Tamer</h3>
 <p>몬스터를 포획해 동료로 삼고 함께 싸우는 3D 액션 게임입니다.</p>
-<p><sub>Google Play 등록 · 업데이트 준비</sub></p>
+<p><sub>Google Play 출시 · 1.0.5</sub></p>
 <p><a href="./docs/games/monster-tamer.md">게임 소개·플레이 영상 →</a> · <a href="https://play.google.com/store/apps/details?id=com.AeDeong.MonsterTamer">Google Play</a></p>
 </td>
 </tr>
