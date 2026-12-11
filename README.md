@@ -42,6 +42,7 @@
 <p>몬스터를 포획해 동료로 삼고 함께 싸우는 3D 액션 게임입니다.</p>
 <p><sub>Google Play 출시 · 1.0.5</sub></p>
 <p><a href="./docs/games/monster-tamer.md">게임 소개·플레이 영상 →</a> · <a href="https://play.google.com/store/apps/details?id=com.AeDeong.MonsterTamer">Google Play</a></p>
+<p><a href="https://github.com/ChoiDaeYoung-94/ChoiDaeYoung-94/blob/main/docs/policies/monster-tamer-privacy.md">개인정보처리방침</a> · <a href="https://github.com/ChoiDaeYoung-94/ChoiDaeYoung-94/blob/main/docs/policies/monster-tamer-deletion.md">계정 삭제 요청</a></p>
 </td>
 </tr>
 <tr>
