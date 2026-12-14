@@ -46,12 +46,13 @@
 </td>
 </tr>
 <tr>
-<td align="center"><b>Incremental</b></td>
-<td>
+<td width="36%" align="center"><a href="./docs/games/incremental.md"><img src="./brand/games/incremental.svg" width="310" alt="검사키우기 대표 일러스트" /></a></td>
+<td width="64%">
 <h3>검사키우기</h3>
-<p>검사를 성장시키는 Android용 2D 방치형 게임입니다.</p>
-<p><sub>Google Play 등록</sub></p>
-<p><a href="./docs/games/incremental.md">게임 소개·시연 영상 →</a> · <a href="https://play.google.com/store/apps/details?id=com.AeDeong.orgIncremental">Google Play</a></p>
+<p>자동 사냥으로 모은 골드로 공격력과 공격 속도를 키우는 2D 방치형 RPG입니다.</p>
+<p><sub>Android · Google Play 출시</sub></p>
+<p><a href="./docs/games/incremental.md">게임 소개·플레이 영상 →</a> · <a href="https://play.google.com/store/apps/details?id=com.AeDeong.orgIncremental">Google Play</a></p>
+<p><a href="https://github.com/ChoiDaeYoung-94/ChoiDaeYoung-94/blob/main/docs/policies/incremental-privacy.md">개인정보처리방침</a> · <a href="https://github.com/ChoiDaeYoung-94/ChoiDaeYoung-94/blob/main/docs/policies/incremental-deletion.md">계정 삭제 요청</a></p>
 </td>
 </tr>
 </table>
