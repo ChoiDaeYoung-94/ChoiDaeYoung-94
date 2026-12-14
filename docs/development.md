@@ -10,7 +10,7 @@ Quad D의 게임은 이 GitHub 계정에서 개발하고 있습니다.
 | Pawblossom Puzzle | TypeScript·Phaser·Capacitor 기반 매치3 퍼즐. 연쇄·특수블록, 10개 스테이지, 영어·한국어 | [보드 엔진](https://github.com/ChoiDaeYoung-94/Pawblossom-Puzzle/blob/main/src/core/BoardEngine.ts) · [개발 계획](https://github.com/ChoiDaeYoung-94/Pawblossom-Puzzle/blob/main/docs/roadmap.ko.md) |
 | Sudden Force FPS | Android 온라인 팀 FPS | [게임 소개와 플레이 방법](games/sudden-force.md) |
 | Monster Tamer | Unity 6·PlayFab·Unity IAP 기반 액션 게임. 포획·동료·성장, 계정·저장, 광고·구매 연동 | [핵심 코드](https://github.com/ChoiDaeYoung-94/Tamer/tree/main/Assets/Scripts/Creatures) · [복구 기록](https://github.com/ChoiDaeYoung-94/Tamer/blob/main/docs/revival/recovery-execution-backlog.ko.md) |
-| 검사키우기 | Unity 기반 2D 자동 전투, 오브젝트 풀링, 로그인·저장, 능력치 강화 | [게임 소개](games/incremental.md) · [플레이 영상](https://user-images.githubusercontent.com/66999597/215687283-d704df78-6818-46a8-8b24-f8daa84d277e.mp4) |
+| 검사키우기 | Google Play 출시판 · Unity 기반 2D 자동 전투, 오브젝트 풀링, 로그인·저장, 능력치 강화 | [게임 소개](games/incremental.md) · [초기 플레이 영상](https://user-images.githubusercontent.com/66999597/215687283-d704df78-6818-46a8-8b24-f8daa84d277e.mp4) |
 
 구현·검증 범위는 각 저장소의 문서를 기준으로 확인해 주세요. 내부 테스트는 정식 출시를 뜻하지 않습니다.
 

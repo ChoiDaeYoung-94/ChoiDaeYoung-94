@@ -3,18 +3,18 @@
 <img src="../../brand/games/incremental.svg" width="100%" alt="노을이 내린 숲에서 은빛 투구를 쓴 검사가 검을 휘두르는 검사키우기 대표 일러스트" />
 
 <p align="center">
-  <b>한 방을 더 세게, 한 번을 더 빠르게.</b><br/>
-  작은 검사가 사냥으로 모은 골드로 무엇부터 키울지 골라 보세요.<br/>
+  <b>사냥은 자동으로, 성장은 내 손으로.</b><br/>
+  검사가 모은 골드로 능력치를 키우고, 경험치가 차면 직접 레벨을 올려 보세요.<br/>
   <sub>Quad D · Android · 2D 방치형 RPG</sub>
 </p>
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.AeDeong.orgIncremental"><b>Google Play에서 설치하기</b></a>　·　
-  <a href="https://user-images.githubusercontent.com/66999597/215687283-d704df78-6818-46a8-8b24-f8daa84d277e.mp4">플레이 영상 보기</a>　·　
+  <a href="https://user-images.githubusercontent.com/66999597/215687283-d704df78-6818-46a8-8b24-f8daa84d277e.mp4">초기 플레이 영상</a>　·　
   <a href="#이용-문의">이용 문의</a>
 </p>
 
-## 검사가 자라는 세 가지 순간
+## Google Play 출시판에서 플레이하는 방법
 
 <p align="center">
   <img src="../../brand/games/incremental-forest.png" width="30%" alt="초록 숲에서 검사가 몬스터를 자동으로 공격하는 장면" />
@@ -26,7 +26,7 @@
 2. **골드를 쓸 때**　공격력을 올리면 한 번에 더 큰 피해를 줍니다. 공격 속도를 올리면 다음 공격이 빨라집니다. 화면 아래 강화 탭에서 두 수치를 비교해 보세요.
 3. **레벨을 올릴 때**　경험치가 충분히 쌓이면 **Level Up!**을 눌러 주세요. 레벨이 오르면 검사와 함께 사냥터의 풍경도 달라집니다.
 
-<sub>화면은 Google Play에 등록된 게임 이미지입니다. 기기와 버전에 따라 표시가 다를 수 있습니다.</sub>
+<sub>위 세 장은 Google Play에 등록된 출시판 이미지입니다. 상단 배너는 이 버전의 검사를 그린 소개용 일러스트입니다.</sub>
 
 ## 이용 문의
 
