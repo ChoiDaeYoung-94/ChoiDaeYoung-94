@@ -1,28 +1,30 @@
 # Monster Tamer
 
-![숲에서 테이머가 박쥐 동료에게 손을 내미는 Monster Tamer 대표 일러스트](../../brand/games/monster-tamer-feature.png)
-
-**풀밭에서 맞붙은 박쥐가 다음 전투에서는 내 편이 됩니다.** Monster Tamer는 사냥터에서 몬스터를 포획하고 동료와 함께 싸우는 3D 액션 게임입니다.
+**사냥터에서 만난 몬스터를 포획하고, 새 동료와 함께 싸우는 3D 액션 게임입니다.**
 
 [Google Play에서 플레이하기](https://play.google.com/store/apps/details?id=com.AeDeong.MonsterTamer) · [이전 버전 플레이 영상 (MP4, 5.9MB)](https://raw.githubusercontent.com/ChoiDaeYoung-94/ChoiDaeYoung-94/main/brand/games/monster-tamer-gameplay.mp4)
 
-## 사냥터에서 마을까지
-
-테이머를 움직여 몬스터와 싸우고, 약해진 몬스터에게 포획을 시도하세요. 포획한 동료는 테이머를 따라다니며 함께 싸웁니다. 다음 탐험을 준비할 때는 마을로 돌아오세요.
+## 사냥터에서 만난 박쥐를 내 편으로
 
 <p>
   <img src="../../brand/games/monster-tamer-field.png" width="260" alt="풀밭에서 박쥐와 보물상자 모양 몬스터를 상대하는 테이머" />
   <img src="../../brand/games/monster-tamer-village.png" width="260" alt="나무 계단을 올라 마을 상점 앞에 선 테이머" />
 </p>
 
-## 골드로 동료와 장비 고르기
+*사냥터 전투 · 마을 상점 입구*
 
-마을 상점에서는 사냥으로 모은 골드를 쓸 수 있습니다. 동료 탭에서 함께 싸울 몬스터를 고르거나, 장비 탭에서 검과 방패를 살펴보세요.
+풀밭에서 몬스터를 약하게 만든 뒤 포획해 보세요. 방금 전까지 상대하던 박쥐가 다음 전투에서는 테이머 곁에서 함께 싸웁니다. 사냥을 마치면 마을로 돌아가 모은 골드로 다음 탐험을 준비하세요.
+
+## 동료를 늘릴까요, 장비를 바꿀까요?
 
 <p>
   <img src="../../brand/games/monster-tamer-shop.png" width="260" alt="박쥐 등 동료 몬스터와 골드 가격을 보여 주는 상점" />
   <img src="../../brand/games/monster-tamer-equipment.png" width="260" alt="검과 방패가 진열된 마을 장비 상점" />
 </p>
+
+*동료 상점 · 장비 상점*
+
+마을 상점의 **동료** 탭에서 함께 싸울 몬스터를 고르세요. **장비** 탭에서는 테이머가 사용할 검과 방패를 살펴볼 수 있습니다.
 
 ## Android 1.0.6
 
