@@ -36,12 +36,12 @@
 </td>
 </tr>
 <tr>
-<td width="36%" align="center"><a href="./docs/games/monster-tamer.md"><img src="./brand/games/monster-tamer.png" width="310" alt="Monster Tamer 소개용 타이틀 카드" /></a></td>
+<td width="36%" align="center"><a href="./docs/games/monster-tamer.md"><img src="./brand/games/monster-tamer-feature.png" width="310" alt="숲에서 박쥐 동료에게 손을 내미는 테이머" /></a></td>
 <td width="64%">
 <h3>Monster Tamer</h3>
 <p>몬스터를 포획해 동료로 삼고 함께 싸우는 3D 액션 게임입니다.</p>
 <p><sub>Google Play 출시 · 1.0.6</sub></p>
-<p><a href="./docs/games/monster-tamer.md">게임 소개·플레이 영상 →</a> · <a href="https://play.google.com/store/apps/details?id=com.AeDeong.MonsterTamer">Google Play</a></p>
+<p><a href="./docs/games/monster-tamer.md">게임 화면·플레이 영상 →</a> · <a href="https://play.google.com/store/apps/details?id=com.AeDeong.MonsterTamer">Google Play</a></p>
 <p><a href="https://github.com/ChoiDaeYoung-94/ChoiDaeYoung-94/blob/main/docs/policies/monster-tamer-privacy.md">개인정보처리방침</a> · <a href="https://github.com/ChoiDaeYoung-94/ChoiDaeYoung-94/blob/main/docs/policies/monster-tamer-deletion.md">계정 삭제 요청</a></p>
 </td>
 </tr>
@@ -57,7 +57,7 @@
 </tr>
 </table>
 
-<sub>각 이미지는 소개용 타이틀 카드입니다. 실제 게임 화면과 영상은 게임별 페이지에서 확인하실 수 있습니다.</sub>
+<sub>실제 게임 화면과 영상은 게임별 페이지에서 확인하실 수 있습니다.</sub>
 
 ## Quad D 소식
 
