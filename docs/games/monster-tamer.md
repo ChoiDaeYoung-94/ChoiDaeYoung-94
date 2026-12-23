@@ -24,7 +24,9 @@
   <img src="../../brand/games/monster-tamer-equipment.png" width="260" alt="검과 방패가 진열된 마을 장비 상점" />
 </p>
 
-## Android 1.0.5
+## Android 1.0.6
+
+게임에서 **설정 → 계정 및 개인정보 → 개인정보처리방침**을 누르면 [Quad D의 Monster Tamer 개인정보처리방침](../policies/monster-tamer-privacy.md)이 열립니다.
 
 2026년 12월 11일 업데이트로 게임 시작 화면과 마을 UI가 달라졌습니다. 처음이라면 **Google 없이 시작**으로 손님 플레이를 선택할 수 있습니다. 손님은 앱 데이터를 지우거나 기기를 바꾸면 기존 진행에 다시 접근하기 어려울 수 있습니다. 이전에 Google Play Games로 플레이했다면 원래 사용하던 계정으로 시작하세요.
 
