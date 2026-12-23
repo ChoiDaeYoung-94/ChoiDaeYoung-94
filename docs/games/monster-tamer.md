@@ -4,7 +4,7 @@
 
 **풀밭에서 맞붙은 박쥐가 다음 전투에서는 내 편이 됩니다.** Monster Tamer는 사냥터에서 몬스터를 포획하고 동료와 함께 싸우는 3D 액션 게임입니다.
 
-[Google Play에서 플레이하기](https://play.google.com/store/apps/details?id=com.AeDeong.MonsterTamer) · [이전 버전 플레이 영상 보기](https://github.com/user-attachments/assets/243e5193-5e8f-4966-8b98-c724b62767dd)
+[Google Play에서 플레이하기](https://play.google.com/store/apps/details?id=com.AeDeong.MonsterTamer) · [이전 버전 플레이 영상 (MP4, 5.9MB)](https://raw.githubusercontent.com/ChoiDaeYoung-94/ChoiDaeYoung-94/main/brand/games/monster-tamer-gameplay.mp4)
 
 ## 사냥터에서 마을까지
 
